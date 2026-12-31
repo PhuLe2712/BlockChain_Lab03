@@ -1,7 +1,5 @@
 # BlockChain_Lab03 - SpeedRunEthereum (Challenges 0 - 5)
 
-Bài tập cá nhân môn Blockchain: hoàn thành các challenge từ 0 đến 5 trên [SpeedRunEthereum](https://speedrunethereum.com/) sử dụng Scaffold-ETH 2 và Hardhat.
-
 ## Danh sách các Challenge
 
 | STT | Tên Challenge | Thư mục | Contract chính | Kết quả `yarn test` |
